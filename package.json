@@ -1,0 +1,23 @@
+{
+  "name": "aws-node-deploy",
+  "version": "1.0.0",
+  "description": "A node project to deploy into AWS",
+  "license": "ISC",
+  "author": "Ashique Mahamud",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dot-env": "^0.0.1",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
